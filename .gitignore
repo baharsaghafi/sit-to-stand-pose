@@ -3,3 +3,4 @@ videos/
 *.mp4
 *.mov
 .DS_Store
+models/
