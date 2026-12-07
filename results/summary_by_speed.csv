@@ -1,0 +1,4 @@
+speed,reps_found,clear_frames_pct,stand_up_time_mean_s,stand_up_time_sd_s,time_between_reps_mean_s,seated_knee_angle_mean,max_trunk_lean_mean,five_reps_time_s
+slow,5,100.0,1.42,0.186,8.886,84.2,29.8,37.11
+normal,5,98.5,0.53,0.072,4.481,83.2,21.2,18.34
+fast,5,100.0,0.33,0.014,1.873,83.4,20.8,7.81
